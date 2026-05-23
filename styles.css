@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f4ff;
+  color: #4a4a6a;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #7c6fcd;
+}
+
+.contador-tareas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 12px rgba(124, 111, 205, 0.1);
+}
+
+.contador-total,
+.contador-pendientes,
+.contador-completadas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+.contador-total {
+  background-color: #e8e4ff;
+}
+
+.contador-pendientes {
+  background-color: #fde8f0;
+}
+
+.contador-completadas {
+  background-color: #d9f5e8;
+}
+
+.contador-tareas h3 {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #7a7a9a;
+}
+
+.total-valor,
+.pendientes-valor,
+.completadas-valor {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.total-valor {
+  color: #7c6fcd;
+}
+
+.pendientes-valor {
+  color: #e87aaa;
+}
+
+.completadas-valor {
+  color: #4dbb88;
+}
+
+/* Agregar tarea */
+.agregar-tarea {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.agregar-tarea input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 2px solid #e0d9ff;
+  border-radius: 10px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  background-color: #ffffff;
+  color: #4a4a6a;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.agregar-tarea input:focus {
+  border-color: #7c6fcd;
+}
+
+.agregar-tarea button {
+  padding: 0.75rem 1.25rem;
+  background-color: #7c6fcd;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.agregar-tarea button:hover {
+  background-color: #6a5cb8;
+}
+
+/* Lista de tareas */
+.lista-tareas {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(124, 111, 205, 0.1);
+}
+
+.lista-tareas ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista-tareas li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid #f0eeff;
+}
+
+.lista-tareas li:last-child {
+  border-bottom: none;
+}
+
+.lista-tareas li input[type="checkbox"] {
+  accent-color: #7c6fcd;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.lista-tareas li span {
+  flex: 1;
+  font-size: 0.95rem;
+}
+
+.lista-tareas li span.completada {
+  text-decoration: line-through;
+  color: #b0b0c8;
+}
+
+.btn-eliminar {
+  padding: 0.4rem 0.8rem;
+  background-color: #fde8f0;
+  color: #e87aaa;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-eliminar:hover {
+  background-color: #fbc9db;
+}

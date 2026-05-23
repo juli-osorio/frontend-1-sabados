@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tareas</title>
+
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Lista de Tareas</h1>
+    </header>
+
+    <main class="contador-tareas">
+        <div class="contador-total">
+            <h3>Total</h3>
+            <span class="total-valor" id="total">0</span>
+        </div>
+
+        <div class="contador-pendientes">
+            <h3>Pendientes</h3>
+            <span class="pendientes-valor" id="pendientes">0</span>
+        </div>
+
+        <div class="contador-completadas">
+            <h3>Completadas</h3>
+            <span class="completadas-valor" id="completadas">0</span>
+        </div>     
+    </main>
+
+    <div class="agregar-tarea">
+        <input type="text" id="input-tarea" placeholder="Escribe una tarea">
+        <button id="boton-agregar">Agregar tarea</button>
+    </div>
+
+    <section class="lista-tareas">
+        <ul id="lista">
+        </ul>
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
